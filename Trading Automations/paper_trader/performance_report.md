@@ -1,47 +1,46 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-11-27_
+_Last updated: 2026-12-01_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 16d |
-| VZ | three_red_days_quick | 2026-11-17 | 2026-11-27 | closes today |
-| NVDA | rsi_oversold_p21_t35 | 2026-11-10 | 2026-11-30 | 3d |
-| CSCO | rsi_oversold_p21_t35 | 2026-11-10 | 2026-11-30 | 3d |
-| META | three_red_days_quick | 2026-11-19 | 2026-12-01 | 4d |
-| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-03 | 6d |
-| JPM | three_red_days_quick | 2026-11-23 | 2026-12-03 | 6d |
-| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 10d |
-| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 10d |
-| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 11d |
-| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 18d |
-| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 18d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 20d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 20d |
+| NVDA | rsi_oversold_p21_t35 | 2026-11-10 | 2026-11-30 | overdue by 1d |
+| CSCO | rsi_oversold_p21_t35 | 2026-11-10 | 2026-11-30 | overdue by 1d |
+| META | three_red_days_quick | 2026-11-19 | 2026-12-01 | closes today |
+| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-03 | 2d |
+| JPM | three_red_days_quick | 2026-11-23 | 2026-12-03 | 2d |
+| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 6d |
+| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 6d |
+| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 7d |
+| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 14d |
+| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 14d |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 16d |
 
 ## This Week (last 7 days)
-- **Total closed trades:** 3
-- **Win rate:** 0.0%
-- **Average % gain per trade:** -2.66%
-- **Total P&L:** $-784.99
-- **Best trade:** GOOGL (rsi_oversold_p21_t35) -0.51%
-- **Worst trade:** ADBE (three_red_days_quick) -6.75%
-- **vs S&P 500** (same 3 trades, same entry/exit dates): SPY averaged -4.03%/trade ($-1,208.41 total) — you beat SPY by +1.37 pts ($+423.42)
+- **Total closed trades:** 2
+- **Win rate:** 50.0%
+- **Average % gain per trade:** +0.59%
+- **Total P&L:** $+117.00
+- **Best trade:** VZ (three_red_days_quick) +1.68%
+- **Worst trade:** GOOGL (rsi_oversold_p21_t35) -0.51%
+- **vs S&P 500** (same 2 trades, same entry/exit dates): SPY averaged -2.32%/trade ($-464.98 total) — you beat SPY by +2.91 pts ($+581.98)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
 | rsi_oversold_p21_t35 | 1 | 0.0% | -0.51% |
-| three_red_days_quick | 2 | 0.0% | -3.74% |
+| three_red_days_quick | 1 | 100.0% | +1.68% |
 
 ## All-Time (cumulative)
-- **Total closed trades:** 119
-- **Win rate:** 63.9%
-- **Average % gain per trade:** +3.80%
-- **Total P&L:** $+44,924.11
+- **Total closed trades:** 120
+- **Win rate:** 64.2%
+- **Average % gain per trade:** +3.78%
+- **Total P&L:** $+45,091.06
 - **Best trade:** META (low_52w_bounce_loose) +35.51%
 - **Worst trade:** UWMC (52w_low_bounce) -25.20%
-- **vs S&P 500** (same 119 trades, same entry/exit dates): SPY averaged +0.73%/trade ($+8,708.08 total) — you beat SPY by +3.07 pts ($+36,216.03)
+- **vs S&P 500** (same 120 trades, same entry/exit dates): SPY averaged +0.73%/trade ($+8,714.64 total) — you beat SPY by +3.05 pts ($+36,376.42)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
@@ -56,7 +55,7 @@ _Last updated: 2026-11-27_
 | relative_strength_spy_long | 9 | 22.2% | -0.60% |
 | rsi_oversold | 29 | 79.3% | +8.54% |
 | rsi_oversold_p21_t35 | 9 | 55.6% | +1.91% |
-| three_red_days_quick | 11 | 45.5% | -0.49% |
+| three_red_days_quick | 12 | 50.0% | -0.31% |
 
 ## All Trades
 | Ticker | Strategy | Entry Date | Exit Date | % Gain | $ P&L |
@@ -180,3 +179,4 @@ _Last updated: 2026-11-27_
 | CVX | three_red_days_quick | 2026-11-10 | 2026-11-23 | -0.73% | $-70.94 |
 | ADBE | three_red_days_quick | 2026-11-10 | 2026-11-23 | -6.75% | $-664.10 |
 | GOOGL | rsi_oversold_p21_t35 | 2026-11-03 | 2026-11-24 | -0.51% | $-49.95 |
+| VZ | three_red_days_quick | 2026-11-17 | 2026-11-30 | +1.68% | $+166.95 |
