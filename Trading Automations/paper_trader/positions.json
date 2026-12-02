@@ -15,24 +15,6 @@
     "shares": 35,
     "entry_price": 280.89
   },
-  "NVDA_rsi_oversold_p21_t35": {
-    "ticker": "NVDA",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-10",
-    "exit_date": "2026-11-30",
-    "shares": 55,
-    "entry_price": 171.79,
-    "pending_exit_order_id": "a36bb139-132a-4db2-b204-10d1be1c1fca"
-  },
-  "CSCO_rsi_oversold_p21_t35": {
-    "ticker": "CSCO",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-10",
-    "exit_date": "2026-11-30",
-    "shares": 101,
-    "entry_price": 96.91,
-    "pending_exit_order_id": "dc8c6e6d-8e8b-4642-9a4b-bcdf4e26cd2e"
-  },
   "META_rsi_oversold_p21_t35": {
     "ticker": "META",
     "strategy": "rsi_oversold_p21_t35",
@@ -64,15 +46,6 @@
     "exit_date": "2026-12-08",
     "shares": 167,
     "entry_price": 59.95
-  },
-  "META_three_red_days_quick": {
-    "ticker": "META",
-    "strategy": "three_red_days_quick",
-    "entry_date": "2026-11-19",
-    "exit_date": "2026-12-01",
-    "shares": 16,
-    "entry_price": 624.07,
-    "pending_exit_order_id": "fd08a686-6c1d-4eb5-9194-203567a68bb4"
   },
   "JPM_three_red_days_quick": {
     "ticker": "JPM",
