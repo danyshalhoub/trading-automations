@@ -13,7 +13,8 @@
     "entry_date": "2026-11-03",
     "exit_date": "2026-12-03",
     "shares": 35,
-    "entry_price": 280.89
+    "entry_price": 280.89,
+    "pending_exit_order_id": "e84a879e-b9e7-4ac8-b812-87a657d99180"
   },
   "META_rsi_oversold_p21_t35": {
     "ticker": "META",
@@ -53,7 +54,8 @@
     "entry_date": "2026-11-23",
     "exit_date": "2026-12-03",
     "shares": 32,
-    "entry_price": 318.62
+    "entry_price": 318.62,
+    "pending_exit_order_id": "2f2f5f5d-1766-48d4-884d-3bdae5c446e7"
   },
   "UNH_rsi_oversold_p21_t35": {
     "ticker": "UNH",
