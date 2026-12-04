@@ -1,20 +1,20 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 22d |
-| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-03 | closes today |
-| JPM | three_red_days_quick | 2026-11-23 | 2026-12-03 | closes today |
-| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 4d |
-| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 4d |
-| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 5d |
-| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 12d |
-| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 12d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 14d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 23d |
+| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-03 | overdue by 1d |
+| JPM | three_red_days_quick | 2026-11-23 | 2026-12-03 | overdue by 1d |
+| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
+| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
+| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 4d |
+| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 11d |
+| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 11d |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 13d |
 
 ## This Week (last 7 days)
 - **Total closed trades:** 4
