@@ -7,15 +7,6 @@
     "shares": 77,
     "entry_price": 129.17
   },
-  "GOOGL_low_52w_bounce_loose": {
-    "ticker": "GOOGL",
-    "strategy": "low_52w_bounce_loose",
-    "entry_date": "2026-11-03",
-    "exit_date": "2026-12-03",
-    "shares": 35,
-    "entry_price": 280.89,
-    "pending_exit_order_id": "e84a879e-b9e7-4ac8-b812-87a657d99180"
-  },
   "META_rsi_oversold_p21_t35": {
     "ticker": "META",
     "strategy": "rsi_oversold_p21_t35",
@@ -47,15 +38,6 @@
     "exit_date": "2026-12-08",
     "shares": 167,
     "entry_price": 59.95
-  },
-  "JPM_three_red_days_quick": {
-    "ticker": "JPM",
-    "strategy": "three_red_days_quick",
-    "entry_date": "2026-11-23",
-    "exit_date": "2026-12-03",
-    "shares": 32,
-    "entry_price": 318.62,
-    "pending_exit_order_id": "2f2f5f5d-1766-48d4-884d-3bdae5c446e7"
   },
   "UNH_rsi_oversold_p21_t35": {
     "ticker": "UNH",

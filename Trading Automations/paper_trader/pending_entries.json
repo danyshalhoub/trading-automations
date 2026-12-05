@@ -1,1 +1,7 @@
-{}
+{
+  "185ecd45-6bde-41d9-8f9f-eb59cdee1fd5": {
+    "ticker": "AAPL",
+    "strategy": "three_red_days_quick",
+    "hold_days": 8
+  }
+}

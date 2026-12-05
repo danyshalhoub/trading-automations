@@ -7,8 +7,6 @@ _Last updated: 2026-12-04_
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
 | PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 23d |
-| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-03 | overdue by 1d |
-| JPM | three_red_days_quick | 2026-11-23 | 2026-12-03 | overdue by 1d |
 | META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
 | CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
 | NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 4d |
@@ -17,33 +15,34 @@ _Last updated: 2026-12-04_
 | NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 13d |
 
 ## This Week (last 7 days)
-- **Total closed trades:** 4
-- **Win rate:** 75.0%
-- **Average % gain per trade:** -0.65%
-- **Total P&L:** $-218.62
-- **Best trade:** CSCO (rsi_oversold_p21_t35) +2.37%
+- **Total closed trades:** 6
+- **Win rate:** 83.3%
+- **Average % gain per trade:** +0.23%
+- **Total P&L:** $+174.91
+- **Best trade:** GOOGL (low_52w_bounce_loose) +3.19%
 - **Worst trade:** NVDA (rsi_oversold_p21_t35) -8.34%
-- **vs S&P 500** (same 4 trades, same entry/exit dates): SPY averaged +0.10%/trade ($+40.46 total) — you trailed SPY by -0.75 pts ($-259.08)
+- **vs S&P 500** (same 6 trades, same entry/exit dates): SPY averaged -0.38%/trade ($-227.63 total) — you beat SPY by +0.61 pts ($+402.54)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
+| low_52w_bounce_loose | 1 | 100.0% | +3.19% |
 | rsi_oversold_p21_t35 | 2 | 50.0% | -2.98% |
-| three_red_days_quick | 2 | 100.0% | +1.69% |
+| three_red_days_quick | 3 | 100.0% | +1.39% |
 
 ## All-Time (cumulative)
-- **Total closed trades:** 123
-- **Win rate:** 64.2%
-- **Average % gain per trade:** +3.65%
-- **Total P&L:** $+44,705.49
+- **Total closed trades:** 125
+- **Win rate:** 64.8%
+- **Average % gain per trade:** +3.63%
+- **Total P&L:** $+45,099.02
 - **Best trade:** META (low_52w_bounce_loose) +35.51%
 - **Worst trade:** UWMC (52w_low_bounce) -25.20%
-- **vs S&P 500** (same 123 trades, same entry/exit dates): SPY averaged +0.71%/trade ($+8,748.54 total) — you beat SPY by +2.94 pts ($+35,956.95)
+- **vs S&P 500** (same 125 trades, same entry/exit dates): SPY averaged +0.68%/trade ($+8,480.46 total) — you beat SPY by +2.95 pts ($+36,618.56)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
 | 52w_low_bounce | 18 | 72.2% | +3.40% |
 | bb_lower_touch | 9 | 88.9% | +3.15% |
-| low_52w_bounce_loose | 9 | 66.7% | +6.27% |
+| low_52w_bounce_loose | 10 | 70.0% | +5.96% |
 | low_52w_bounce_mid | 5 | 40.0% | +4.91% |
 | low_52w_bounce_tight | 2 | 50.0% | +2.99% |
 | macd_bull_cross | 8 | 62.5% | +0.59% |
@@ -52,7 +51,7 @@ _Last updated: 2026-12-04_
 | relative_strength_spy_long | 9 | 22.2% | -0.60% |
 | rsi_oversold | 29 | 79.3% | +8.54% |
 | rsi_oversold_p21_t35 | 11 | 54.5% | +1.02% |
-| three_red_days_quick | 13 | 53.8% | -0.16% |
+| three_red_days_quick | 14 | 57.1% | -0.09% |
 
 ## All Trades
 | Ticker | Strategy | Entry Date | Exit Date | % Gain | $ P&L |
@@ -180,3 +179,5 @@ _Last updated: 2026-12-04_
 | NVDA | rsi_oversold_p21_t35 | 2026-11-10 | 2026-12-01 | -8.34% | $-787.60 |
 | CSCO | rsi_oversold_p21_t35 | 2026-11-10 | 2026-12-01 | +2.37% | $+231.95 |
 | META | three_red_days_quick | 2026-11-19 | 2026-12-01 | +1.70% | $+170.08 |
+| GOOGL | low_52w_bounce_loose | 2026-11-03 | 2026-12-04 | +3.19% | $+313.25 |
+| JPM | three_red_days_quick | 2026-11-23 | 2026-12-04 | +0.79% | $+80.28 |
