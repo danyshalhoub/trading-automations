@@ -1,33 +1,34 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-08_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 23d |
-| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
-| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | 3d |
-| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | 4d |
-| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 11d |
-| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 11d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 13d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 27d |
+| META | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | overdue by 1d |
+| CRM | rsi_oversold_p21_t35 | 2026-11-17 | 2026-12-07 | overdue by 1d |
+| NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | closes today |
+| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 7d |
+| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 7d |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 9d |
+| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | 9d |
 
 ## This Week (last 7 days)
-- **Total closed trades:** 6
-- **Win rate:** 83.3%
-- **Average % gain per trade:** +0.23%
-- **Total P&L:** $+174.91
+- **Total closed trades:** 5
+- **Win rate:** 80.0%
+- **Average % gain per trade:** -0.06%
+- **Total P&L:** $+7.96
 - **Best trade:** GOOGL (low_52w_bounce_loose) +3.19%
 - **Worst trade:** NVDA (rsi_oversold_p21_t35) -8.34%
-- **vs S&P 500** (same 6 trades, same entry/exit dates): SPY averaged -0.38%/trade ($-227.63 total) — you beat SPY by +0.61 pts ($+402.54)
+- **vs S&P 500** (same 5 trades, same entry/exit dates): SPY averaged -0.47%/trade ($-234.18 total) — you beat SPY by +0.41 pts ($+242.14)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
 | low_52w_bounce_loose | 1 | 100.0% | +3.19% |
 | rsi_oversold_p21_t35 | 2 | 50.0% | -2.98% |
-| three_red_days_quick | 3 | 100.0% | +1.39% |
+| three_red_days_quick | 2 | 100.0% | +1.25% |
 
 ## All-Time (cumulative)
 - **Total closed trades:** 125

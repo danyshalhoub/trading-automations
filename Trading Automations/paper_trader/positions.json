@@ -13,7 +13,8 @@
     "entry_date": "2026-11-17",
     "exit_date": "2026-12-07",
     "shares": 15,
-    "entry_price": 623.47
+    "entry_price": 623.47,
+    "pending_exit_order_id": "5021403c-4491-4759-a33d-eebcf365fe28"
   },
   "NVDA_low_52w_bounce_loose": {
     "ticker": "NVDA",
@@ -29,7 +30,8 @@
     "entry_date": "2026-11-17",
     "exit_date": "2026-12-07",
     "shares": 46,
-    "entry_price": 207.44
+    "entry_price": 207.44,
+    "pending_exit_order_id": "265e49ce-759a-440d-be8d-0c6866854df6"
   },
   "NFLX_rsi_oversold_p21_t35": {
     "ticker": "NFLX",
@@ -37,7 +39,8 @@
     "entry_date": "2026-11-18",
     "exit_date": "2026-12-08",
     "shares": 167,
-    "entry_price": 59.95
+    "entry_price": 59.95,
+    "pending_exit_order_id": "98143913-4388-499f-b4b5-ba5ce52de834"
   },
   "UNH_rsi_oversold_p21_t35": {
     "ticker": "UNH",
@@ -54,5 +57,13 @@
     "exit_date": "2026-12-15",
     "shares": 63,
     "entry_price": 157.74
+  },
+  "AAPL_three_red_days_quick": {
+    "ticker": "AAPL",
+    "strategy": "three_red_days_quick",
+    "entry_date": "2026-12-07",
+    "exit_date": "2026-12-17",
+    "shares": 28,
+    "entry_price": 349.87
   }
 }
