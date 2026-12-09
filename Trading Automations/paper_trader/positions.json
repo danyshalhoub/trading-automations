@@ -7,15 +7,6 @@
     "shares": 77,
     "entry_price": 129.17
   },
-  "META_rsi_oversold_p21_t35": {
-    "ticker": "META",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-17",
-    "exit_date": "2026-12-07",
-    "shares": 15,
-    "entry_price": 623.47,
-    "pending_exit_order_id": "5021403c-4491-4759-a33d-eebcf365fe28"
-  },
   "NVDA_low_52w_bounce_loose": {
     "ticker": "NVDA",
     "strategy": "low_52w_bounce_loose",
@@ -23,24 +14,6 @@
     "exit_date": "2026-12-17",
     "shares": 64,
     "entry_price": 156.76
-  },
-  "CRM_rsi_oversold_p21_t35": {
-    "ticker": "CRM",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-17",
-    "exit_date": "2026-12-07",
-    "shares": 46,
-    "entry_price": 207.44,
-    "pending_exit_order_id": "265e49ce-759a-440d-be8d-0c6866854df6"
-  },
-  "NFLX_rsi_oversold_p21_t35": {
-    "ticker": "NFLX",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-18",
-    "exit_date": "2026-12-08",
-    "shares": 167,
-    "entry_price": 59.95,
-    "pending_exit_order_id": "98143913-4388-499f-b4b5-ba5ce52de834"
   },
   "UNH_rsi_oversold_p21_t35": {
     "ticker": "UNH",
