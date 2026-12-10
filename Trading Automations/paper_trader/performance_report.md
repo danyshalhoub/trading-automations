@@ -1,16 +1,16 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-10_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 28d |
-| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 6d |
-| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 6d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 8d |
-| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | 8d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 29d |
+| UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 5d |
+| XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | 5d |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 7d |
+| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | 7d |
 
 ## This Week (last 7 days)
 - **Total closed trades:** 5
