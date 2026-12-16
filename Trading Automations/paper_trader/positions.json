@@ -15,24 +15,6 @@
     "shares": 64,
     "entry_price": 156.76
   },
-  "UNH_rsi_oversold_p21_t35": {
-    "ticker": "UNH",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-25",
-    "exit_date": "2026-12-15",
-    "shares": 29,
-    "entry_price": 340.45,
-    "pending_exit_order_id": "bc0a8a4c-4074-4d3d-9a36-bed67255bde2"
-  },
-  "XOM_rsi_oversold_p21_t35": {
-    "ticker": "XOM",
-    "strategy": "rsi_oversold_p21_t35",
-    "entry_date": "2026-11-25",
-    "exit_date": "2026-12-15",
-    "shares": 63,
-    "entry_price": 157.74,
-    "pending_exit_order_id": "f64b45b3-ba5f-4b61-b4a3-04380dab1a80"
-  },
   "AAPL_three_red_days_quick": {
     "ticker": "AAPL",
     "strategy": "three_red_days_quick",
@@ -40,5 +22,61 @@
     "exit_date": "2026-12-17",
     "shares": 28,
     "entry_price": 349.87
+  },
+  "AAPL_rsi_oversold_p21_t35": {
+    "ticker": "AAPL",
+    "strategy": "rsi_oversold_p21_t35",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-04",
+    "shares": 30,
+    "entry_price": 329.29
+  },
+  "GOOGL_low_52w_bounce_loose": {
+    "ticker": "GOOGL",
+    "strategy": "low_52w_bounce_loose",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-14",
+    "shares": 37,
+    "entry_price": 266.41
+  },
+  "GOOGL_low_52w_bounce_mid": {
+    "ticker": "GOOGL",
+    "strategy": "low_52w_bounce_mid",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-08",
+    "shares": 37,
+    "entry_price": 266.41
+  },
+  "NVDA_low_52w_bounce_mid": {
+    "ticker": "NVDA",
+    "strategy": "low_52w_bounce_mid",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-08",
+    "shares": 82,
+    "entry_price": 120.55
+  },
+  "JPM_rsi_oversold_p21_t35": {
+    "ticker": "JPM",
+    "strategy": "rsi_oversold_p21_t35",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-04",
+    "shares": 34,
+    "entry_price": 291.15
+  },
+  "JPM_low_52w_bounce_loose": {
+    "ticker": "JPM",
+    "strategy": "low_52w_bounce_loose",
+    "entry_date": "2026-12-15",
+    "exit_date": "2027-01-14",
+    "shares": 34,
+    "entry_price": 291.13
+  },
+  "V_three_red_days_quick": {
+    "ticker": "V",
+    "strategy": "three_red_days_quick",
+    "entry_date": "2026-12-15",
+    "exit_date": "2026-12-25",
+    "shares": 23,
+    "entry_price": 424.35
   }
 }
