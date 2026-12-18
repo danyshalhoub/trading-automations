@@ -13,7 +13,8 @@
     "entry_date": "2026-11-17",
     "exit_date": "2026-12-17",
     "shares": 64,
-    "entry_price": 156.76
+    "entry_price": 156.76,
+    "pending_exit_order_id": "ed42276b-a969-4331-97a3-ef7a16e5ec3f"
   },
   "AAPL_three_red_days_quick": {
     "ticker": "AAPL",
@@ -21,7 +22,8 @@
     "entry_date": "2026-12-07",
     "exit_date": "2026-12-17",
     "shares": 28,
-    "entry_price": 349.87
+    "entry_price": 349.87,
+    "pending_exit_order_id": "5cda9c53-0f5e-4b51-8ab1-5611bfdef278"
   },
   "AAPL_rsi_oversold_p21_t35": {
     "ticker": "AAPL",

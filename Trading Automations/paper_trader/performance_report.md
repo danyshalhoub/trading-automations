@@ -1,21 +1,21 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 35d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | 1d |
-| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | 1d |
-| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | 9d |
-| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 19d |
-| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 19d |
-| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 23d |
-| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 23d |
-| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 29d |
-| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 29d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 36d |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | closes today |
+| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | closes today |
+| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | 8d |
+| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 18d |
+| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 18d |
+| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 22d |
+| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 22d |
+| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 28d |
+| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 28d |
 
 ## This Week (last 7 days)
 - **Total closed trades:** 2
@@ -24,7 +24,7 @@ _Last updated: 2026-12-16_
 - **Total P&L:** $-587.41
 - **Best trade:** UNH (rsi_oversold_p21_t35) -0.53%
 - **Worst trade:** XOM (rsi_oversold_p21_t35) -5.38%
-- **vs S&P 500** (same 2 trades, same entry/exit dates): SPY averaged +nan%/trade ($+nan total) — you trailed SPY by +nan pts ($+nan)
+- **vs S&P 500** (same 2 trades, same entry/exit dates): SPY averaged -3.92%/trade ($-784.99 total) — you beat SPY by +0.97 pts ($+197.58)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
@@ -37,7 +37,7 @@ _Last updated: 2026-12-16_
 - **Total P&L:** $+43,833.95
 - **Best trade:** META (low_52w_bounce_loose) +35.51%
 - **Worst trade:** UWMC (52w_low_bounce) -25.20%
-- **vs S&P 500** (same 130 trades, same entry/exit dates): SPY averaged +nan%/trade ($+nan total) — you trailed SPY by +nan pts ($+nan)
+- **vs S&P 500** (same 130 trades, same entry/exit dates): SPY averaged +0.57%/trade ($+7,394.86 total) — you beat SPY by +2.82 pts ($+36,439.09)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|

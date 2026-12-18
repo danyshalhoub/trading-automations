@@ -1,1 +1,7 @@
-{}
+{
+  "961865f6-6140-49d0-a2db-87984c3140e0": {
+    "ticker": "JNJ",
+    "strategy": "rsi_oversold_p21_t35",
+    "hold_days": 14
+  }
+}
