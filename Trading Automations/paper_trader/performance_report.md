@@ -1,49 +1,50 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-17_
+_Last updated: 2026-12-18_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 36d |
-| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-17 | closes today |
-| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-17 | closes today |
-| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | 8d |
-| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 18d |
-| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 18d |
-| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 22d |
-| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 22d |
-| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 28d |
-| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 28d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 37d |
+| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | 7d |
+| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 17d |
+| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 17d |
+| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 20d |
+| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 21d |
+| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 21d |
+| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 27d |
+| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 27d |
 
 ## This Week (last 7 days)
-- **Total closed trades:** 2
+- **Total closed trades:** 4
 - **Win rate:** 0.0%
-- **Average % gain per trade:** -2.96%
-- **Total P&L:** $-587.41
+- **Average % gain per trade:** -6.31%
+- **Total P&L:** $-2,512.33
 - **Best trade:** UNH (rsi_oversold_p21_t35) -0.53%
-- **Worst trade:** XOM (rsi_oversold_p21_t35) -5.38%
-- **vs S&P 500** (same 2 trades, same entry/exit dates): SPY averaged -3.92%/trade ($-784.99 total) — you beat SPY by +0.97 pts ($+197.58)
+- **Worst trade:** NVDA (low_52w_bounce_loose) -13.29%
+- **vs S&P 500** (same 4 trades, same entry/exit dates): SPY averaged -1.92%/trade ($-767.27 total) — you trailed SPY by -4.39 pts ($-1,745.06)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
+| low_52w_bounce_loose | 1 | 0.0% | -13.29% |
 | rsi_oversold_p21_t35 | 2 | 0.0% | -2.96% |
+| three_red_days_quick | 1 | 0.0% | -6.04% |
 
 ## All-Time (cumulative)
-- **Total closed trades:** 130
-- **Win rate:** 63.1%
-- **Average % gain per trade:** +3.39%
-- **Total P&L:** $+43,833.95
+- **Total closed trades:** 132
+- **Win rate:** 62.1%
+- **Average % gain per trade:** +3.19%
+- **Total P&L:** $+41,909.03
 - **Best trade:** META (low_52w_bounce_loose) +35.51%
 - **Worst trade:** UWMC (52w_low_bounce) -25.20%
-- **vs S&P 500** (same 130 trades, same entry/exit dates): SPY averaged +0.57%/trade ($+7,394.86 total) — you beat SPY by +2.82 pts ($+36,439.09)
+- **vs S&P 500** (same 132 trades, same entry/exit dates): SPY averaged +0.56%/trade ($+7,412.58 total) — you beat SPY by +2.63 pts ($+34,496.45)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
 | 52w_low_bounce | 18 | 72.2% | +3.40% |
 | bb_lower_touch | 9 | 88.9% | +3.15% |
-| low_52w_bounce_loose | 10 | 70.0% | +5.96% |
+| low_52w_bounce_loose | 11 | 63.6% | +4.21% |
 | low_52w_bounce_mid | 5 | 40.0% | +4.91% |
 | low_52w_bounce_tight | 2 | 50.0% | +2.99% |
 | macd_bull_cross | 8 | 62.5% | +0.59% |
@@ -52,7 +53,7 @@ _Last updated: 2026-12-17_
 | relative_strength_spy_long | 9 | 22.2% | -0.60% |
 | rsi_oversold | 29 | 79.3% | +8.54% |
 | rsi_oversold_p21_t35 | 16 | 43.8% | -0.10% |
-| three_red_days_quick | 14 | 57.1% | -0.09% |
+| three_red_days_quick | 15 | 53.3% | -0.49% |
 
 ## All Trades
 | Ticker | Strategy | Entry Date | Exit Date | % Gain | $ P&L |
@@ -187,3 +188,5 @@ _Last updated: 2026-12-17_
 | NFLX | rsi_oversold_p21_t35 | 2026-11-18 | 2026-12-08 | -0.82% | $-82.54 |
 | UNH | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | -0.53% | $-52.64 |
 | XOM | rsi_oversold_p21_t35 | 2026-11-25 | 2026-12-15 | -5.38% | $-534.77 |
+| NVDA | low_52w_bounce_loose | 2026-11-17 | 2026-12-18 | -13.29% | $-1,333.25 |
+| AAPL | three_red_days_quick | 2026-12-07 | 2026-12-18 | -6.04% | $-591.67 |
