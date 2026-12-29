@@ -1,34 +1,24 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-28_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 44d |
-| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | closes today |
-| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 10d |
-| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 10d |
-| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 13d |
-| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 14d |
-| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 14d |
-| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 20d |
-| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 20d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 47d |
+| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | overdue by 3d |
+| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 7d |
+| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 7d |
+| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 10d |
+| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 11d |
+| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 11d |
+| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 17d |
+| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 17d |
 
 ## This Week (last 7 days)
-- **Total closed trades:** 2
-- **Win rate:** 0.0%
-- **Average % gain per trade:** -9.66%
-- **Total P&L:** $-1,924.92
-- **Best trade:** AAPL (three_red_days_quick) -6.04%
-- **Worst trade:** NVDA (low_52w_bounce_loose) -13.29%
-- **vs S&P 500** (same 2 trades, same entry/exit dates): SPY averaged +0.41%/trade ($+82.98 total) — you trailed SPY by -10.08 pts ($-2,007.90)
 
-| Strategy | Trades | Win Rate | Avg % Gain |
-|---|---|---|---|
-| low_52w_bounce_loose | 1 | 0.0% | -13.29% |
-| three_red_days_quick | 1 | 0.0% | -6.04% |
+No trades closed in the last 7 days.
 
 ## All-Time (cumulative)
 - **Total closed trades:** 132
