@@ -1,20 +1,20 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-29_
+_Last updated: 2026-12-30_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 48d |
-| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | overdue by 4d |
-| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 6d |
-| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 6d |
-| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 9d |
-| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 10d |
-| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 10d |
-| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 16d |
-| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 16d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 49d |
+| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | overdue by 5d |
+| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 5d |
+| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 5d |
+| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 8d |
+| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 9d |
+| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 9d |
+| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 15d |
+| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 15d |
 
 ## This Week (last 7 days)
 
