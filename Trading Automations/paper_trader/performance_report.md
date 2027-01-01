@@ -1,20 +1,20 @@
 # Paper Trading Performance Report
 
-_Last updated: 2026-12-30_
+_Last updated: 2026-12-31_
 
 ## Open Positions
 
 | Ticker | Strategy | Entry Date | Exit Date | Days Until Close |
 |---|---|---|---|---|
-| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 49d |
-| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | overdue by 5d |
-| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 5d |
-| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 5d |
-| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 8d |
-| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 9d |
-| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 9d |
-| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 15d |
-| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 15d |
+| PEP | low_52w_bounce_mid | 2026-10-16 | 2026-11-11 | overdue by 50d |
+| V | three_red_days_quick | 2026-12-15 | 2026-12-25 | overdue by 6d |
+| AAPL | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 4d |
+| JPM | rsi_oversold_p21_t35 | 2026-12-15 | 2027-01-04 | 4d |
+| JNJ | rsi_oversold_p21_t35 | 2026-12-18 | 2027-01-07 | 7d |
+| GOOGL | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 8d |
+| NVDA | low_52w_bounce_mid | 2026-12-15 | 2027-01-08 | 8d |
+| GOOGL | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 14d |
+| JPM | low_52w_bounce_loose | 2026-12-15 | 2027-01-14 | 14d |
 
 ## This Week (last 7 days)
 
@@ -27,7 +27,7 @@ No trades closed in the last 7 days.
 - **Total P&L:** $+41,909.03
 - **Best trade:** META (low_52w_bounce_loose) +35.51%
 - **Worst trade:** UWMC (52w_low_bounce) -25.20%
-- **vs S&P 500** (same 132 trades, same entry/exit dates): SPY averaged +0.57%/trade ($+7,477.82 total) — you beat SPY by +2.62 pts ($+34,431.21)
+- **vs S&P 500** (same 132 trades, same entry/exit dates): SPY averaged +0.57%/trade ($+7,477.85 total) — you beat SPY by +2.62 pts ($+34,431.18)
 
 | Strategy | Trades | Win Rate | Avg % Gain |
 |---|---|---|---|
